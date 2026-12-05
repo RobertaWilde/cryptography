@@ -8,6 +8,12 @@ Changelog
 
 .. note:: This version is not yet released and is under active development.
 
+* Added :mod:`~cryptography.salt_migration`, a reentrant salt-field
+  migration helper with a durable
+  ``record_id``/``salt_location``/``migration_state`` ledger, current-field
+  reads with legacy fallback, copy-before-cleanup, and batched SQLite
+  execution.
+
 .. _v51-0-1:
 
 51.0.1 - 2026-12-03

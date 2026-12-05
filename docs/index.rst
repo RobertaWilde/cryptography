@@ -69,6 +69,7 @@ hazmat layer only when necessary.
 
     fernet
     cobblestone
+    salt-migration
     x509/index
 
 .. toctree::
